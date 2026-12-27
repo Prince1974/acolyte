@@ -1,6 +1,6 @@
 const BRAND = 'Acolyte';
 
-const layout = ({ title, desc, body, scripts = '' }) => `<!doctype html>
+export const layout = ({ title, desc, body, scripts = '', styles = '' }) => `<!doctype html>
 <html lang="fr">
 <head>
   <meta charset="utf-8">
@@ -13,11 +13,13 @@ const layout = ({ title, desc, body, scripts = '' }) => `<!doctype html>
   <link rel="stylesheet" href="/fonts/fonts.css">
   <link rel="stylesheet" href="/css/base.css">
   <link rel="stylesheet" href="/css/pages.css">
+  ${styles}
 </head>
 <body class="grain pages">
   <header class="pg-nav">
     <a class="pg-brand" href="/"><img src="/icon.svg" alt="" width="28" height="28"><span>Acolyte<b>.</b></span></a>
     <nav class="pg-nav-links">
+      <a href="/histoires">Histoires</a>
       <a href="/guides">Guides</a>
       <a href="/app">Mon espace</a>
       <a class="pg-nav-cta" href="/quiz?restart=1">Analyser ma conv</a>
@@ -30,6 +32,7 @@ const layout = ({ title, desc, body, scripts = '' }) => `<!doctype html>
     <div class="pg-footer-in">
       <a class="pg-brand" href="/"><img src="/icon.svg" alt="" width="22" height="22"><span>acolyte</span></a>
       <nav>
+        <a href="/histoires">Histoires</a>
         <a href="/guides">Guides</a>
         <a href="/legal/cgu">CGU</a>
         <a href="/legal/cgv">CGV</a>

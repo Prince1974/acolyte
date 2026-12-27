@@ -31,6 +31,7 @@ import {
   renderGuidesIndex,
   renderLegal,
 } from './content.mjs';
+import { renderHistoire, renderHistoiresIndex } from './histoires.mjs';
 
 const __dirname = fileURLToPath(new URL('.', import.meta.url));
 const PUBLIC_DIR = resolve(__dirname, '..', 'public');
@@ -490,6 +491,12 @@ const server = createServer(async (req, res) => {
       return page ? html(res, 200, page) : html(res, 404, render404());
     }
     if (pathname === '/aide') return html(res, 200, renderAide());
+    if (pathname === '/histoires') return html(res, 200, renderHistoiresIndex());
+    const histoireMatch = pathname.match(/^\/histoires\/([a-z0-9-]+)$/);
+    if (histoireMatch) {
+      const page = renderHistoire(histoireMatch[1]);
+      return page ? html(res, 200, page) : html(res, 404, render404());
+    }
 
     // Friendly URL mapping for app pages.
     const pages = {

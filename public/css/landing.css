@@ -502,6 +502,7 @@
   padding: 84px 22px;
   position: relative;
 }
+.sec-wide { width: min(100%, 980px); }
 .sec-head { text-align: center; }
 .sec-title {
   font-family: var(--font-display);

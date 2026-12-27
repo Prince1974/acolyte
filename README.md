@@ -38,6 +38,7 @@ Sans clé LLM, l'analyse fonctionne avec le moteur heuristique local (intérêt,
 - `/quiz` — tunnel en 12 étapes : prénoms, appli, timing, problème, objectif, test de réflexes, import (copier-coller ou captures), analyse, aperçu verrouillé, paywall, écran de fin.
 - `/app` — espace membre : liste des dossiers, détail (intérêt, humeur, signaux, réponse copiable, deux alternatives, « Autre réponse », plan, conversation), réécriture de brouillon, nouvelle analyse, réglages (abonnement, résiliation, suppression des données).
 - `/login`, `/signup`, `/forgot-password` — authentification (cookie de session `HttpOnly`), import automatique des dossiers créés en invité.
+- `/histoires`, `/histoires/:slug` — 3 histoires interactives originales (personnages fictifs, 4 paliers chacune) : jauge d'intérêt, 3 choix par palier, réaction du personnage, feedback + règle à retenir, fin selon le score. Progression en `localStorage` (`kp.histoires.v1`).
 - `/guides`, `/guides/:slug` — 5 guides/outils dont un test « Faut-il la relancer ? » et des listes de messages copiables.
 - `/legal/:slug` — CGU, CGV, confidentialité, mentions légales.
 - `/aide` — formulaire de contact + FAQ.
@@ -85,11 +86,12 @@ komplice/
 │   ├── server.mjs      # serveur HTTP, routage, en-têtes de sécurité, API
 │   ├── analyzer.mjs    # moteur local + LLM optionnel + transcription des captures
 │   ├── content.mjs     # guides, pages légales, aide, 404 (rendu serveur)
+│   ├── histoires.mjs   # histoires interactives : données + rendu serveur
 │   └── store.mjs       # persistance JSON, comptes, sessions, dossiers
 ├── public/
 │   ├── index.html, quiz.html, app.html, login.html
-│   ├── css/            # base, landing, quiz, app, pages
-│   ├── js/             # common, landing, quiz, app, auth, pages
+│   ├── css/            # base, landing, quiz, app, pages, histoires
+│   ├── js/             # common, landing, quiz, app, auth, pages, histoires
 │   ├── fonts/          # polices woff2 auto-hébergées
 │   ├── img/            # avatars SVG
 │   ├── icon.svg, og.svg, manifest.webmanifest, sw.js
