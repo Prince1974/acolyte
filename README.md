@@ -2,6 +2,8 @@
 
 > Plus jamais de « vu » à 23 h.
 
+**Démo en ligne : https://acolyte-app.onrender.com**
+
 Acolyte est un site web complet (landing, tunnel de quiz, espace membre, guides, pages légales) inspiré de [komplice.app](https://komplice.app) : l'utilisateur colle une conversation ou dépose des captures, Acolyte estime l'intérêt de l'autre personne, décode son humeur et propose une réponse prête à copier, adaptée au style de l'utilisateur.
 
 Marque, textes, visuels et interface sont originaux. Le projet n'est affilié ni à komplice.app ni aux applications tierces citées (Snapchat, Instagram, TikTok, WhatsApp, Tinder, Hinge, Bumble, SMS).
@@ -98,13 +100,13 @@ komplice/
 
 ## Déploiement (Render, gratuit)
 
-Le projet est prêt pour **Render** (service web Node, plan gratuit) via le blueprint [`render.yaml`](render.yaml) :
+Le site est déployé sur **Render** (service web Node, plan gratuit) via le blueprint [`render.yaml`](render.yaml) : **https://acolyte-app.onrender.com** (déploiement automatique à chaque push sur `main`).
 
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/Prince1974/acolyte)
 
 1. Se connecter à Render avec GitHub et autoriser le dépôt `Prince1974/acolyte`.
 2. Render lit `render.yaml` et déploie automatiquement (région Francfort, Node 24, `COOKIE_SECURE=1`, health check `/api/health`).
-3. Ajouter éventuellement une clé LLM (`OPENAI_API_KEY`, `OPENROUTER_API_KEY` ou `GROQ_API_KEY`) dans *Environment* pour activer les réponses IA et la lecture des captures.
+3. Ajouter éventuellement une clé LLM (`OPENAI_API_KEY`, `OPENROUTER_API_KEY` ou `GROQ_API_KEY`) dans *Environment* pour activer les réponses IA et la lecture des captures (sans clé, le moteur heuristique local répond déjà).
 
 > **Stockage éphémère** : sur le plan gratuit de Render, le système de fichiers (donc `data/db.json`) est réinitialisé à chaque redéploiement, redémarrage ou mise en veille. C'est acceptable pour une démo (les comptes et dossiers peuvent disparaître). Pour une vraie production, brancher un disque persistant (plan payant) ou une base externe, puis un vrai paiement et de vrais e-mails.
 
