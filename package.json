@@ -1,0 +1,14 @@
+{
+  "name": "acolyte",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Acolyte — l'IA qui transforme ton match en date. Landing, tunnel quiz, analyse de conversations et espace membre.",
+  "scripts": {
+    "start": "node server/server.mjs",
+    "dev": "node --watch server/server.mjs"
+  },
+  "engines": {
+    "node": ">=22.5"
+  }
+}

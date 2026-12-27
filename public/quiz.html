@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07070b">
+  <title>Ton profil Acolyte · Acolyte</title>
+  <meta name="description" content="2 minutes pour savoir où tu en es avec elle : Acolyte analyse votre conversation et t’écrit la réponse à envoyer.">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/fonts/fonts.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/quiz.css">
+</head>
+<body class="grain quiz-page">
+  <main class="kp-quiz" id="quiz-app">
+    <div class="kp-wrap">
+      <header class="kp-top">
+        <button type="button" class="kp-back" id="kp-back" aria-label="Retour" hidden>←</button>
+        <a class="kp-brand" href="/" aria-label="Acolyte, accueil"><img src="/icon.svg" alt="" width="24" height="24"><span>Acolyte<b>.</b></span></a>
+        <a class="kp-login" id="kp-login" href="/login">Se connecter</a>
+      </header>
+      <div class="kp-progress" aria-hidden="true"><span id="kp-progress-bar" style="width:8%"></span></div>
+      <div id="kp-step" class="kp-step" aria-live="polite"></div>
+    </div>
+    <div class="kp-actions" id="kp-actions"></div>
+  </main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="/js/common.js" defer></script>
+  <script src="/js/quiz.js" defer></script>
+</body>
+</html>

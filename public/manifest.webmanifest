@@ -1,0 +1,13 @@
+{
+  "name": "Acolyte — Plus jamais en vu",
+  "short_name": "Acolyte",
+  "description": "L’IA qui transforme ton match en date. Colle ta conv, Acolyte t’écrit la réponse.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#06070b",
+  "theme_color": "#06070b",
+  "lang": "fr",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

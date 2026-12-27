@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#06070b">
+  <title>Connexion · Acolyte</title>
+  <meta name="description" content="Connecte-toi à Acolyte pour retrouver tes dossiers, tes réponses et ton abonnement.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/fonts/fonts.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/pages.css">
+</head>
+<body class="grain pages">
+  <header class="pg-nav">
+    <a class="pg-brand" href="/"><img src="/icon.svg" alt="" width="28" height="28"><span>Acolyte<b>.</b></span></a>
+    <nav class="pg-nav-links">
+      <a href="/guides">Guides</a>
+      <a href="/app">Mon espace</a>
+      <a class="pg-nav-cta" href="/quiz?restart=1">Analyser ma conv</a>
+    </nav>
+  </header>
+
+  <main class="pg-main auth-main">
+    <section class="auth-shell">
+      <div class="auth-side">
+        <p class="pg-kicker">Ton espace Acolyte</p>
+        <h1>Reprends ta conv <em>où tu l’as laissée</em>.</h1>
+        <p class="pg-lead">Tes dossiers, tes réponses et ton abonnement, au même endroit — sur ton téléphone comme sur ton ordi.</p>
+        <ul class="auth-points">
+          <li><i>✓</i><span>Tes analyses précédentes et les réponses prêtes à copier</span></li>
+          <li><i>✓</i><span>Ton abonnement synchronisé, résiliable en 1 clic</span></li>
+          <li><i>✓</i><span>Tes dossiers créés sans compte importés automatiquement à la connexion</span></li>
+        </ul>
+        <p class="auth-note">Démo : aucun e-mail réel n’est envoyé. Les comptes et les dossiers sont enregistrés localement sur ce serveur.</p>
+      </div>
+
+      <div class="auth-card" id="auth-card">
+        <div class="auth-tabs" id="auth-tabs" role="tablist" aria-label="Connexion ou création de compte"></div>
+        <h2 id="auth-title">Content de te revoir.</h2>
+        <p class="auth-sub" id="auth-sub">Connecte-toi pour retrouver tes dossiers et tes réponses.</p>
+        <form class="auth-form" id="auth-form" novalidate></form>
+        <p class="auth-msg" id="auth-msg" role="status" aria-live="polite"></p>
+        <div class="auth-alt" id="auth-alt"></div>
+        <p class="auth-legal">En continuant, tu acceptes les <a href="/legal/cgu">CGU</a> et la <a href="/legal/confidentialite">politique de confidentialité</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pg-footer">
+    <div class="pg-footer-in">
+      <a class="pg-brand" href="/"><img src="/icon.svg" alt="" width="22" height="22"><span>acolyte</span></a>
+      <nav>
+        <a href="/guides">Guides</a>
+        <a href="/legal/cgu">CGU</a>
+        <a href="/legal/cgv">CGV</a>
+        <a href="/legal/confidentialite">Confidentialité</a>
+        <a href="/legal/mentions">Mentions légales</a>
+        <a href="/aide">Contact</a>
+      </nav>
+    </div>
+    <p class="pg-footer-note">Acolyte est un outil d'aide à la conversation. Respecte les gens, respecte un non.</p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="/js/common.js" defer></script>
+  <script src="/js/auth.js" defer></script>
+</body>
+</html>
